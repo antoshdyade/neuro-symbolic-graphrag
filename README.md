@@ -3,9 +3,9 @@
 > **Neuro-Symbolic GraphRAG: Mitigating Multi-Hop Hallucinations in Domain-Specific Question Answering via Subgraph Pruning and Entailment Verification**
 
 ## Authors
-- **Antosh Madappa Dyade** (Corresponding Author) — *Assistant Professor, Shri Vithal Education & Research Institute, Pandharpur, MH, India* (antosh@dyade.in)
-- **Maheshwari Antosh Dyade** — *Assistant Professor, Shri Vithal Education & Research Institute, Pandharpur, MH, India* (maheshwari@dyade.in)
-- **Krishna Antosh Dyade** — *Student, Karnataka Government School, Aurad, KA, India* (krishna@dyade.in)
+- **Antosh Madappa Dyade** (Corresponding Author) — *Assistant Professor, Shri Vithal Education & Research Institute, Pandharpur, MH, India*
+- **Maheshwari Antosh Dyade** — *Assistant Professor, Shri Vithal Education & Research Institute, Pandharpur, MH, India* 
+- **Krishna Antosh Dyade** — *Student, Karnataka Government School, Aurad, KA, India*
 
 ## Overview
 **NS-GraphRAG** mitigates multi-hop hallucinations in domain-specific Question Answering using quantized open-weights 7B–9B LLMs on a single consumer or Colab GPU (16–24 GB VRAM). It combines:
@@ -50,9 +50,6 @@ python run_experiments.py \
 # Launch interactive Live Lab UI (Gradio)
 python live_lab_gradio.py
 ```
-
-## Re-Importing Results into the Manuscript
-Upload `ns_graphrag_results.json` inside the **Benchmarks** tab of the NS-GraphRAG Manuscript Studio to automatically refresh Tables 5–8, Figures 3–4, and regenerate the submission-ready `.DOCX`.
 
 ## Citation
 ```bibtex
